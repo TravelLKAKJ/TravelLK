@@ -1,0 +1,141 @@
+<html>
+<head>
+<meta charset="UTF-8"><!--external css for styling-->
+<link rel="stylesheet"  href="styles.css"> 
+<script src="translate.js"></script>
+<script src="https://translate.googleapis.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <title>Home</title>
+    <style>
+        body {
+            background-color: #fafafa;
+            margin: 5;
+            padding: 20px;
+        }
+    </style>
+<div class="header">
+<table width="100%">
+    <tr>
+        <td style = "width:min-content;">
+            <a href = "index.html">
+            <img src = "logo.svg" alt = "logo" width = "250px" height = 75px style="align-items: center" class="hover-image" class="logo">
+        </td>
+       
+        <td style= "align-items:center;" class="navbar">
+            <a href = "Destinations.html"  class="hover-text"><b>Destinations</b></a>
+            <a href = "Accommodation.html" class="hover-text" ><b>Accommodation</b></a>
+            <a href = "Food.html" class="hover-text"><b>Food</b></a>
+            <a href = "Transport.html"   class="hover-text"><b>Transport</b></a>
+            <a href = "About.html" class="hover-text"><b>About Us</b></a>
+        </td>
+        <td style=" text-align:right; position:relative;">
+            <div style="position:relative;display:inline-block; cursor:pointer;" onclick="toggleTranslate();">
+                <img src = "translate.png" class ="hover-translate" style="padding-right: 10px;">
+                <div id="translateBox" style ="display:none;position:absolute;top:30px;right:0;background:white;border:2px solid #ffa500;border-radius:10px;padding:10px;z-index:9999;box-shadow:0px 4px 10px rgba(0,0,0,0.2);">
+                <div id="google_translate_element"></div>
+                </div>
+            </div>
+            
+            <img src = "favourites.png"class ="hover-main-features" style="padding-right:10px;">
+            <a href="#instagram.com">
+                <img src = "instagram.png"  class ="hover-main-features" style="padding-right: 10px;">
+            </a>
+            <a href="log_in.html">
+                <img src = "account.png"  class ="hover-main-features" style="padding-right:10px;">
+            </a>
+
+
+        </td>
+    </tr>
+</table>
+
+</head>
+</div>
+
+
+
+<div class="accommodation-box">
+    <table width="100%">
+        <tr>
+            <td width="50%" style="margin-right: 10px; position:relative"class="accom-carousel-container">
+                <div class="accom-carousel">
+                    <img src="shangrilla.jpg"class="accommodation-box-img">
+                    <img src="shangrilla2.jpg" class="accommodation-box-img">
+                    <img src="shangrilla3.jpg" class="accommodation-box-img">
+                    <img src="shangrilla4.webp" class="accommodation-box-img">
+                </div>
+
+
+
+            </td>
+            <td width="50%" style="margin-left: 10px;">
+                <h1 class="accom-heading">Shangrilla Golf Resort and Spa (Hambanthota)</h1>
+                <p class="accom-text">Shangrilla is a beautiful luxurious hotel located in Hambanthota, equipped with world-class facilities and golf course.</p>
+                <br>
+                <a href="https://www.shangri-la.com/hambantota/shangrila/">
+                    <img src="book.svg" align="right"class="book">
+                </a>
+                <img src="4-star.svg" align="left" class="rating">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="accommodation-box">
+    <table width="100%">
+        <tr>
+            <td width="50%" style="margin-right: 10px; position:relative"class="accom-carousel-container">
+                <div class="accom-carousel">
+                    <img src="life1.png"class="accommodation-box-img">
+                    <img src="life2.jpg" class="accommodation-box-img">
+                    <img src="life3.avif" class="accommodation-box-img">
+                    <img src="life4.jpg" class="accommodation-box-img">
+                    <img src="life5.avif" class="accommodation-box-img">
+
+                </div>
+
+
+
+            </td>
+            <td width="50%" style="margin-left: 10px;">
+                <h1 class="accom-heading">Cinnamon Life - City Of Dreams (Colombo)</h1>
+                <p class="accom-text">Cinnamon Life is one of the latest luxurious hotels located in the heart of Colombo, offering world-class service and prestige with modern and revolutionary architecture.</p>
+                <br>
+                <a href="https://www.cinnamonhotels.com/cinnamon-life-city-of-dreams-sri-lanka?utm_source=google&utm_medium=organic&utm_campaign=gbp">
+                    <img src="book.svg" align="right"class="book">
+                </a>
+                <img src="5-star.svg" align="left" class="rating">
+            </td>
+        </tr>
+    </table>
+</div>
+
+
+<div class="accommodation-box">
+    <table width="100%">
+        <tr>
+            <td width="50%" style="margin-right: 10px; position:relative"class="accom-carousel-container">
+                <div class="accom-carousel">
+                    <img src="aliya4.jpg" class="accommodation-box-img">
+                    <img src="aliya5.jpg" class="accommodation-box-img">
+                    <img src="aliya2.webp" class="accommodation-box-img">
+                    
+
+
+                </div>
+
+
+
+            </td>
+            <td width="50%" style="margin-left: 10px;">
+                <h1 class="accom-heading">Aliya Resort and Spa (Sigirya)</h1>
+                <p class="accom-text">Aliya Resort and Spa is a peaceful yet luxurious retreat located in the historic town of Sigirya with a view right by the Sigirya Rock, offering a more Sri Lankan experience away from all the hustle and bustle in the city.</p>
+                <br>
+                <a href="https://www.themacollection.com/aliya-resort/">
+                    <img src="book.svg" align="right"class="book">
+                </a>
+                <img src="3-star.svg" align="left" class="rating">
+            </td>
+        </tr>
+    </table>
+</div>
+</html>

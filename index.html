@@ -1,0 +1,126 @@
+<html>
+<head>
+<meta charset="UTF-8"><!--external css for styling-->
+<link rel="stylesheet"  href="styles.css"> 
+<script src="translate.js"></script>
+<script src="https://translate.googleapis.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <title>Home</title>
+    <style>
+        body {
+            background-color: #fafafa;
+            margin: 5;
+            padding: 20px;
+        }
+    </style>
+<div class="header">
+<table width="100%">
+    <tr>
+        <td style = "width:min-content;">
+            <a href = "index.html">
+            <img src = "logo.svg" alt = "logo" width = "250px" height = 75px style="align-items: center" class="hover-image" class="logo">
+        </td>
+       
+        <td style= "align-items:center;" class="navbar">
+            <a href = "Destinations.html"  class="hover-text"><b>Destinations</b></a>
+            <a href = "Accommodation.html" class="hover-text" ><b>Accommodation</b></a>
+            <a href = "Food.html" class="hover-text"><b>Food</b></a>
+            <a href = "Transport.html"   class="hover-text"><b>Transport</b></a>
+            <a href = "About.html" class="hover-text"><b>About Us</b></a>
+        </td>
+        <td style=" text-align:right; position:relative;">
+            <div style="position:relative;display:inline-block; cursor:pointer;" onclick="toggleTranslate();">
+                <img src = "translate.png" class ="hover-translate" style="padding-right: 10px;">
+                <div id="translateBox" style ="display:none;position:absolute;top:30px;right:0;background:white;border:2px solid #ffa500;border-radius:10px;padding:10px;z-index:9999;box-shadow:0px 4px 10px rgba(0,0,0,0.2);">
+                <div id="google_translate_element"></div>
+                </div>
+            </div>
+            
+            <img src = "favourites.png"class ="hover-main-features" style="padding-right:10px;">
+            <a href="#instagram.com">
+                <img src = "instagram.png"  class ="hover-main-features" style="padding-right: 10px;">
+            </a>
+            <a href="log_in.html">
+                <img src = "account.png"  class ="hover-main-features" style="padding-right:10px;">
+            </a>
+
+
+        </td>
+    </tr>
+</table>
+
+</head>
+</div>
+<body>
+<hr>
+</hr>
+ <!-----------------------------------------------------------------------------TOP-------------------------------------------------------------->
+<div style="position: relative;" class="carousel-container">  
+    <div class="carousel">
+        <iframe 
+        width="100%" 
+        height="100%" 
+        src="https://www.youtube.com/embed/8g9ccCkT-u0?si=dd2W_y6_63-FyLaC" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin"
+        controls:none;
+        allowfullscreen>
+
+        </iframe>
+        <img src = "sigiriya.jpeg" width = "100%" height = "100%">
+        
+        <img src = "train.jpg">
+        <img src = "train(2).jpg">
+    </div>
+</div>
+<h1 class="gradienttext" style="position: absolute; top: 45%; left: 20%; transform: translate(-50%,-50%); font-family: 'Canva Sans', sans-serif;">Sri Lanka</h1>
+<h2 class="gradientsubtext" style="position: absolute; top: 60%; left: 250px; transform: translate(-50%,-50%); font-family: 'Canva Sans', sans-serif;">Explore PARADISE</h2>
+<a href = "Destinations.html" class="buttons">
+    <img src="Plan.png" alt="Plan Your Trip" width="150px" height="50px" class="hover-image" style="position: absolute; top: 73%; left: 18%; transform: translate(-50%,-50%);">
+    </a>
+</div>
+
+
+<table style= width:100%; padding:10px; align:center;>
+    <tr padding:10px column-gap:20px;>
+        <td width="45%" height="30%" column-gap:20px;>
+            <img src = "Galle.webp" alt-text ="Galle-Bird's Eye View" class="box-round" width="100%">
+        </td>
+        <td width="10%">    </td>
+        <td style ="width:45%;padding:20px" class="maintext" >
+            <h1 class="gradienttext" style="font-size: 30px;"><b>WELCOME TO SRI LANKA</b></h1>
+            <p class="maintext"style="font:Canva Sans;Sans Serif">Discover the wonders of Sri Lanka with us! Experience the colorful food,culture and natural elegance of our enchanted island PARADISE!!
+                Travelling long distance can be exhaustiing and it takes even more to plan to have a good time. Which is why we are here, to help you plan your  trip with ease. Here at travelLK, we help you make the your travel planning as easily as possible, you can book accomodation,hire transport, plan your deestinations, learn about the country, and much more. Making your experienceas comfortable and as enjoyable, so you can take your mind offf all this stress on planning and hand that to us. Let the magic of our Islad amaze you and make you head back with tons of memories.
+            </p>
+        </td>
+        </tr>
+</table>
+
+<br>
+
+</br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+
+<footer class="footer">
+    <hr>
+    <p align="left">Contact Us : 02245434543 </p>
+    <p align="left">Email : travellk.enjoyoyurtravels.com</p>
+    <p align="left" id ="instagram">Follow Us : @travellk</p>
+    <p align="left">Address : No.45, Kings Road, Colombo, Sri Lanka</p>
+    <p class ="footer" >&copy; 2024 Sri Lanka Travel Guide. All rights reserved.</p>
+
+
+    <hr>
+
+</footer>
+
+
+
+</body>
+</html>
